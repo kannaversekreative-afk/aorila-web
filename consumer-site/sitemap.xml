@@ -1,9 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://aorila.com/</loc></url>
-<url><loc>https://aorila.com/projects/</loc></url>
+<url><loc>https://aorila.com/services/</loc></url>
+<url><loc>https://aorila.com/case-studies/</loc></url>
+<url><loc>https://aorila.com/about/</loc></url>
+<url><loc>https://aorila.com/blog/</loc></url>
+<url><loc>https://aorila.com/contact/</loc></url>
 <url><loc>https://aorila.com/labs/</loc></url>
+<url><loc>https://aorila.com/projects/</loc></url>
 <url><loc>https://aorila.com/divisions/</loc></url>
 <url><loc>https://aorila.com/press/</loc></url>
-<url><loc>https://aorila.com/contact/</loc></url>
 </urlset>
