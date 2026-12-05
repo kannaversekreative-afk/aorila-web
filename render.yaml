@@ -2,7 +2,7 @@ services:
   - type: static
     name: aorila-site
     plan: free
-    staticPublishPath: consumer-site
+    staticPublishPath: aorila-site
     pullRequestPreviewsEnabled: true
     envVars:
       - key: NODE_VERSION
